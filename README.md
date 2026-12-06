@@ -2,7 +2,7 @@
 
 <h3 align="center">The full experience lives on my site: <a href="https://malik-zain-555.github.io/Malik-Zain-555/">malik-zain-555.github.io/Malik-Zain-555/</a></h3>
 
-<p align="center"><b>60</b> public repos · <b>6</b> followers · <b>4</b> stars earned · <sub>synced automatically, last on 2026-12-05</sub></p>
+<p align="center"><b>60</b> public repos · <b>6</b> followers · <b>4</b> stars earned · <sub>synced automatically, last on 2026-12-06</sub></p>
 
 ## Hi, I'm Malik Zain
 
@@ -21,11 +21,11 @@ BS CS student at Riphah and AI/ML intern at FlyRank, in Islamabad. I build small
 
 ## Recently pushed
 
+- [Malik-Zain-555](https://github.com/Malik-Zain-555/Malik-Zain-555) · pushed today
 - [MUDABBIR](https://github.com/Malik-Zain-555/MUDABBIR) · pushed today
 - [sahi-daam-fair-price-detector](https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector) · Estimates fair prices for Pakistani property listings using ML and fl… · pushed yesterday
 - [SecureStego](https://github.com/Malik-Zain-555/SecureStego) · Encrypt a message with AES-256-GCM and hide it in PNG/BMP images or W… · pushed 6 days ago
-- [Malik-Zain-555](https://github.com/Malik-Zain-555/Malik-Zain-555) · pushed 21 days ago
-- [Hisaab](https://github.com/Malik-Zain-555/Hisaab) · Hisaab is an AI-assisted, vibe-coded expense tracker for friends, roo… · pushed 37 days ago
+- [Hisaab](https://github.com/Malik-Zain-555/Hisaab) · Hisaab is an AI-assisted, vibe-coded expense tracker for friends, roo… · pushed 38 days ago
 
 ## Activity
 
