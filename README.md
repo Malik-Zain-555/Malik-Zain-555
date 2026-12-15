@@ -2,7 +2,7 @@
 
 <h3 align="center">The full experience lives on my site: <a href="https://malik-zain-555.github.io/Malik-Zain-555/">malik-zain-555.github.io/Malik-Zain-555/</a></h3>
 
-<p align="center"><b>63</b> public repos · <b>6</b> followers · <b>4</b> stars earned · <sub>synced automatically, last on 2026-12-14</sub></p>
+<p align="center"><b>64</b> public repos · <b>6</b> followers · <b>4</b> stars earned · <sub>synced automatically, last on 2026-12-15</sub></p>
 
 ## Hi, I'm Malik Zain
 
@@ -12,20 +12,20 @@ BS CS student at Riphah and AI/ML intern at FlyRank, in Islamabad. I build small
 
 | Project | Result | The honest caveat | Live from GitHub |
 |---|---|---|---|
-| [sahi-daam-fair-price-detector](https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector) | in progress | Fair prices for Pakistani property listings, from zameen.com. No headline metric until I can defend one. | ★ 0 · Jupyter Notebook · pushed 9 days ago<br><sub>last commit: “feat(model): train price model, add fair-price detector and Str…”</sub> |
+| [sahi-daam-fair-price-detector](https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector) | in progress | Fair prices for Pakistani property listings, from zameen.com. No headline metric until I can defend one. | ★ 0 · Jupyter Notebook · pushed 10 days ago<br><sub>last commit: “feat(model): train price model, add fair-price detector and Str…”</sub> |
 | [resume-category-classifier](https://github.com/Malik-Zain-555/resume-category-classifier) | **74.4%** test accuracy (71.8% with TF-IDF) | Says UNSURE when it isn't confident. Shipped with FastAPI + Docker. | ★ 0 · Jupyter Notebook · pushed 1 months ago<br><sub>last commit: “Readme Updated”</sub> |
 | [fake_news_style_detector](https://github.com/Malik-Zain-555/fake_news_style_detector) | **~98%** accuracy | It learned the source's style, not truth: a "Reuters" shortcut sits in the top weights. | ★ 0 · Jupyter Notebook · pushed 1 months ago<br><sub>last commit: “Fake news: model learns source style, not truth (reuters shortc…”</sub> |
 | [churn-prediction-pipeline](https://github.com/Malik-Zain-555/churn-prediction-pipeline) | **0.86** ROC-AUC, 83% recall | ColumnTransformer + Pipeline, deployed as a Streamlit app. | ★ 0 · Python · pushed 3 months ago<br><sub>last commit: “Merge remote README and devcontainer files”</sub> |
-| [MUDABBIR-FYP](https://github.com/Malik-Zain-555/MUDABBIR-FYP) | university final year project | Work in progress. | ★ 1 · JavaScript · pushed 2 days ago<br><sub>last commit: “feat: navbar quick-link panels, photo hero and landing redesign…”</sub> |
+| [MUDABBIR-FYP](https://github.com/Malik-Zain-555/MUDABBIR-FYP) | university final year project | Work in progress. | ★ 1 · JavaScript · pushed 3 days ago<br><sub>last commit: “feat: navbar quick-link panels, photo hero and landing redesign…”</sub> |
 | [Zylo](https://github.com/Malik-Zain-555/Zylo) | full-stack social platform | Tutorial-guided: where I learned full-stack basics. | ★ 1 · EJS · pushed 18 months ago<br><sub>last commit: “add tost messages”</sub> |
 
 ## Recently pushed
 
+- [halka](https://github.com/Malik-Zain-555/halka) · A light web browser for Windows: Rust around WebView2, with few tabs… · pushed today
 - [kinoro](https://github.com/Malik-Zain-555/kinoro) · A fast video and music player for Windows, in Rust. 4K by the graphic… · pushed today
 - [swoop](https://github.com/Malik-Zain-555/swoop) · Download videos: paste a link, or hold a key over one in your browser… · pushed today
 - [Malik-Zain-555](https://github.com/Malik-Zain-555/Malik-Zain-555) · pushed today
-- [Riphah-DDB_ADBMS-Project](https://github.com/Malik-Zain-555/Riphah-DDB_ADBMS-Project) · pushed today
-- [MUDABBIR](https://github.com/Malik-Zain-555/MUDABBIR) · pushed 2 days ago
+- [Riphah-DDB_ADBMS-Project](https://github.com/Malik-Zain-555/Riphah-DDB_ADBMS-Project) · pushed yesterday
 
 ## Activity
 
