@@ -2,7 +2,7 @@
 
 <h3 align="center">The full experience lives on my site: <a href="https://malik-zain-555.github.io/Malik-Zain-555/">malik-zain-555.github.io/Malik-Zain-555/</a></h3>
 
-<p align="center"><b>64</b> public repos · <b>6</b> followers · <b>4</b> stars earned · <sub>synced automatically, last on 2026-12-16</sub></p>
+<p align="center"><b>64</b> public repos · <b>6</b> followers · <b>4</b> stars earned · <sub>synced automatically, last on 2026-12-17</sub></p>
 
 ## Hi, I'm Malik Zain
 
@@ -16,7 +16,7 @@ BS CS student at Riphah and AI/ML intern at FlyRank, in Islamabad. I build small
 | [resume-category-classifier](https://github.com/Malik-Zain-555/resume-category-classifier) | **74.4%** test accuracy (71.8% with TF-IDF) | Says UNSURE when it isn't confident. Shipped with FastAPI + Docker. | ★ 0 · Jupyter Notebook · pushed 1 months ago<br><sub>last commit: “Readme Updated”</sub> |
 | [fake_news_style_detector](https://github.com/Malik-Zain-555/fake_news_style_detector) | **~98%** accuracy | It learned the source's style, not truth: a "Reuters" shortcut sits in the top weights. | ★ 0 · Jupyter Notebook · pushed 1 months ago<br><sub>last commit: “Fake news: model learns source style, not truth (reuters shortc…”</sub> |
 | [churn-prediction-pipeline](https://github.com/Malik-Zain-555/churn-prediction-pipeline) | **0.86** ROC-AUC, 83% recall | ColumnTransformer + Pipeline, deployed as a Streamlit app. | ★ 0 · Python · pushed 3 months ago<br><sub>last commit: “Merge remote README and devcontainer files”</sub> |
-| [MUDABBIR-FYP](https://github.com/Malik-Zain-555/MUDABBIR-FYP) | university final year project | Work in progress. | ★ 1 · JavaScript · pushed 4 days ago<br><sub>last commit: “feat: navbar quick-link panels, photo hero and landing redesign…”</sub> |
+| [MUDABBIR-FYP](https://github.com/Malik-Zain-555/MUDABBIR-FYP) | university final year project | Work in progress. | ★ 1 · JavaScript · pushed 5 days ago<br><sub>last commit: “feat: navbar quick-link panels, photo hero and landing redesign…”</sub> |
 | [Zylo](https://github.com/Malik-Zain-555/Zylo) | full-stack social platform | Tutorial-guided: where I learned full-stack basics. | ★ 1 · EJS · pushed 18 months ago<br><sub>last commit: “add tost messages”</sub> |
 
 ## Recently pushed
