@@ -151,7 +151,7 @@
       "caveat": "ColumnTransformer + Pipeline, deployed as a Streamlit app."
     },
     {
-      "repo": "MUDABBIR-FYP",
+      "repo": "MUDABBIR",
       "name": "MUDABBIR-FYP",
       "metric": "FYP",
       "unit": "university",
@@ -329,5 +329,78 @@
       "itch.io",
       "https://zikakito.itch.io/"
     ]
-  ]
+  ],
+  "readme": {
+    "_help": "Only the GitHub profile README uses this part. 'lit' is how many of a building's 100 windows are on; null draws a building site.",
+    "line": "I learn by building, not by theory.",
+    "about": "I'm a BS CS student at Riphah International University and an AI/ML intern at FlyRank, in Islamabad. I ship small desktop apps, train machine-learning models, and then go looking for where they break. No offense to theory, it just isn't how I learn.",
+    "apps": [
+      {
+        "repo": "kinoro",
+        "name": "Kinoro",
+        "image": "site/music.png",
+        "alt": "Kinoro playing a song, with its lyrics beside it",
+        "url": "https://malik-zain-555.github.io/kinoro/",
+        "text": "A fast video and music player for Windows. 4K on the graphics chip, lyrics, an equalizer, and English subtitles made offline for videos that have none.",
+        "links": [["Microsoft Store", "https://apps.microsoft.com/detail/9P6MRZ0BQDFL"], ["Website", "https://malik-zain-555.github.io/kinoro/"], ["Code", "https://github.com/Malik-Zain-555/kinoro"]]
+      },
+      {
+        "repo": "swoop",
+        "name": "Swoop",
+        "image": "site/window.png",
+        "alt": "The Swoop window with a video ready to download",
+        "url": "https://malik-zain-555.github.io/swoop/",
+        "text": "Download videos by pointing at them. Hold a key over a video in your browser, swoop to a format, let go. Runs on Windows, macOS and Linux.",
+        "links": [["Download", "https://malik-zain-555.github.io/swoop/"], ["Code", "https://github.com/Malik-Zain-555/swoop"]]
+      }
+    ],
+    "apps_note": "Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for \"light in weight\". It works, and it still needs signed updates before a public release.",
+    "models": [
+      {
+        "repo": "resume-category-classifier",
+        "name": "Resume classifier",
+        "lit": 74,
+        "score": "74.4% test accuracy",
+        "text": "Sorts resumes into 24 job types. Embeddings beat TF-IDF (71.8%).",
+        "catch": "It isn't always sure, so it answers UNSURE when confidence is low."
+      },
+      {
+        "repo": "fake_news_style_detector",
+        "name": "Fake news detector",
+        "lit": 98,
+        "score": "~98% accuracy",
+        "text": "Looks brilliant, so I opened it up to see what it had learned.",
+        "catch": "It learned the publisher's writing style, not truth. The word \"Reuters\" sits in the top weights."
+      },
+      {
+        "repo": "churn-prediction-pipeline",
+        "name": "Churn prediction",
+        "lit": 83,
+        "score": "83% recall, 0.86 ROC-AUC",
+        "text": "Finds customers about to leave, from raw data to a Streamlit app.",
+        "catch": "17 of every 100 customers who leave still slip past it."
+      },
+      {
+        "repo": "sahi-daam-fair-price-detector",
+        "name": "Sahi Daam",
+        "lit": null,
+        "score": "Under construction",
+        "text": "What should a house in Islamabad really cost?",
+        "catch": "17,000 scraped listings cleaned down to 8,400, and no headline number until I can defend one."
+      }
+    ],
+    "more": [
+      "[**Mudabbir**](https://github.com/Malik-Zain-555/MUDABBIR), my final-year project with a team: a platform for studying the Quran by subject. The [reader](https://mudabbir.onrender.com) is live.",
+      "[**SecureStego**](https://github.com/Malik-Zain-555/SecureStego) encrypts a message, then hides it inside a picture or a sound file.",
+      "[**Hisaab**](https://github.com/Malik-Zain-555/Hisaab) splits expenses between friends and roommates. AI-assisted and vibe-coded.",
+      "[**Last Walker**](https://github.com/Malik-Zain-555/Last-Walker), my first ever game, made in Unity.",
+      "[**Zylo**](https://github.com/Malik-Zain-555/Zylo), a social platform. Tutorial-guided, and where I learned full-stack basics."
+    ],
+    "love": [
+      "**JavaScript**, and websites that move. That's where I started.",
+      "**Small apps that open instantly.** It's why I build them in Rust.",
+      "**Opening up a model** to see what it really learned.",
+      "**Making games**, even the clumsy first ones."
+    ]
+  }
 }

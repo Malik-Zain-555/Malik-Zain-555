@@ -5,7 +5,7 @@ on:
     - cron: "23 */6 * * *"      # every 6 hours
   push:
     branches: [main]
-    paths: [projects.json, .github/scripts/update_readme.py, .github/workflows/update-readme.yml]
+    paths: [projects.json, ".github/scripts/**", assets/glyphs.json, .github/workflows/update-readme.yml]
   workflow_dispatch:             # "Run workflow" button
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "readme-bot"
           git config user.email "readme-bot@users.noreply.github.com"
-          git add README.md
+          git add README.md assets
           if git diff --cached --quiet; then echo "no changes"; else
             git commit -m "readme: auto-update $(date -u +%F)"
             git pull --rebase
