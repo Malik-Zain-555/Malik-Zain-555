@@ -1,92 +1,57 @@
-<a href="https://malik-zain-555.github.io/Malik-Zain-555/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-night.svg"><img src="assets/city-day.svg" width="100%" alt="Malik Zain. I learn by building, not by theory. My last year on GitHub drawn as Islamabad: one building per day, one lit window per contribution."></picture></a>
+<a href="https://malik-zain-555.github.io/Malik-Zain-555/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-night.svg"><img src="assets/city-day.svg" width="100%" alt="Zain Ali, also known as ZIKAKITO. I learn by building, not by theory. A drawing of Islamabad where every tower is a day on GitHub and every lit window is one of 295 contributions in the last year."></picture></a>
 
-I'm a BS CS student at Riphah International University and an AI/ML intern at FlyRank, in Islamabad. I ship small desktop apps, train machine-learning models, and then go looking for where they break. No offense to theory, it just isn't how I learn.
+<p align="center"><a href="https://malik-zain-555.github.io/Malik-Zain-555/"><img src="assets/link-site.svg" width="32%" alt="My site: Play with it"></a>
+<a href="https://www.linkedin.com/in/malikzain555/"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn: Work with me"></a>
+<a href="https://zikakito.itch.io/"><img src="assets/link-itch.svg" width="32%" alt="itch.io: Find ZIKAKITO"></a></p>
 
-[**Site**](https://malik-zain-555.github.io/Malik-Zain-555/) &nbsp;•&nbsp; [**LinkedIn**](https://www.linkedin.com/in/malikzain555/) &nbsp;•&nbsp; [**itch.io**](https://zikakito.itch.io/)
+I'm **Zain Ali**, a BS CS student at Riphah and AI/ML intern at FlyRank in Islamabad. Online I'm **ZIKAKITO**. Every graph below is my real data.
 
-## Apps you can install today
+<a href="https://malik-zain-555.github.io/kinoro/"><img src="assets/kinoro.svg" width="100%" alt="Kinoro, a video and music player for Windows, free in the Microsoft Store. It opens in half a second and writes English subtitles without the internet. Built in Rust with AI help."></a>
 
-<table><tr>
-<td width="50%" valign="top">
-<h3>Kinoro</h3>
-<a href="https://malik-zain-555.github.io/kinoro/"><img src="https://raw.githubusercontent.com/Malik-Zain-555/kinoro/HEAD/site/music.png" alt="Kinoro playing a song, with its lyrics beside it" width="100%"></a>
-<p>A fast video and music player for Windows. 4K on the graphics chip, lyrics, an equalizer, and English subtitles made offline for videos that have none.</p>
-<p><b><a href="https://apps.microsoft.com/detail/9P6MRZ0BQDFL">Microsoft Store</a> &nbsp;•&nbsp; <a href="https://malik-zain-555.github.io/kinoro/">Website</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/kinoro">Code</a></b><br><sub>Written in Rust, with AI help. Version 0.5.0, released yesterday.</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>Swoop</h3>
-<a href="https://malik-zain-555.github.io/swoop/"><img src="https://raw.githubusercontent.com/Malik-Zain-555/swoop/HEAD/site/window.png" alt="The Swoop window with a video ready to download" width="100%"></a>
-<p>Download videos by pointing at them. Hold a key over a video in your browser, swoop to a format, let go. Runs on Windows, macOS and Linux.</p>
-<p><b><a href="https://malik-zain-555.github.io/swoop/">Download</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/swoop">Code</a></b><br><sub>Written in Rust, with AI help. Version 0.6.1, released 8 days ago.</sub></p>
-</td>
-</tr></table>
+<p align="center"><a href="https://apps.microsoft.com/detail/9P6MRZ0BQDFL">Microsoft Store</a> &nbsp;•&nbsp; <a href="https://malik-zain-555.github.io/kinoro/">Website</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/kinoro">Code</a></p>
 
-Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for "light in weight". Built with AI help. It works, and it still needs signed updates before a public release.
+<a href="https://malik-zain-555.github.io/swoop/"><img src="assets/swoop.svg" width="100%" alt="Swoop downloads videos by pointing at them: hold Alt and Q over a video, move to a format, let go. The wheel is for Windows; macOS and Linux get a simple window. Built in Rust with AI help."></a>
 
-## Models, with the catch written down
+<p align="center"><a href="https://malik-zain-555.github.io/swoop/">Download</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/swoop">Code</a></p>
 
-Each building has 100 windows. The lit ones are the score.
+<a href="https://github.com/Malik-Zain-555/halka"><img src="assets/halka.svg" width="100%" alt="Halka, Urdu for light: a light web browser for Windows that sheds ads and lets idle tabs sleep. Built in Rust with AI help. Not released yet."></a>
 
-<table>
-<tr><td width="50%" valign="top">
-<img src="assets/resume-category-classifier.svg" align="left" width="120" alt="">
-<h3><a href="https://github.com/Malik-Zain-555/resume-category-classifier">Resume classifier</a></h3>
-<p><b>74.4% test accuracy</b></p>
-<p>Sorts resumes into 24 job types. Embeddings beat TF-IDF (71.8%).</p>
-<p><b>The catch:</b> It isn't always sure, so it answers UNSURE when confidence is low.</p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/fake_news_style_detector.svg" align="left" width="120" alt="">
-<h3><a href="https://github.com/Malik-Zain-555/fake_news_style_detector">Fake news detector</a></h3>
-<p><b>~98% accuracy</b></p>
-<p>Looks brilliant, so I opened it up to see what it had learned.</p>
-<p><b>The catch:</b> It learned the publisher's writing style, not truth. The word "Reuters" sits in the top weights.</p>
-</td></tr>
-<tr><td width="50%" valign="top">
-<img src="assets/churn-prediction-pipeline.svg" align="left" width="120" alt="">
-<h3><a href="https://github.com/Malik-Zain-555/churn-prediction-pipeline">Churn prediction</a></h3>
-<p><b>83% recall, 0.86 ROC-AUC</b></p>
-<p>Finds customers about to leave, from raw data to a Streamlit app.</p>
-<p><b>The catch:</b> 17 of every 100 customers who leave still slip past it.</p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/sahi-daam-fair-price-detector.svg" align="left" width="120" alt="">
-<h3><a href="https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector">Sahi Daam</a></h3>
-<p><b>Under construction</b></p>
-<p>What should a house in Islamabad really cost?</p>
-<p><b>The catch:</b> 17,000 scraped listings cleaned down to 8,400, and no headline number until I can defend one.</p>
-</td></tr>
-</table>
+<a href="https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/houses-night.svg"><img src="assets/houses-day.svg" width="100%" alt="Sahi Daam: 700 real Islamabad house listings plotted by size and price, with the median price per size, the listings asking over twice that median, and the median price per marla in ten areas, from D-12 at 120 lakh to Soan Garden at 41."></picture></a>
 
-## More I've built
+<a href="https://github.com/Malik-Zain-555/fake_news_style_detector"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reuters-night.svg"><img src="assets/reuters-day.svg" width="100%" alt="Fake news detector: 98% accurate, but the word Reuters is in 99.8% of real articles and 1.3% of fake ones. A true fact in clickbait style was called fake, and a false claim in news style was called real."></picture></a>
 
-- [**Mudabbir**](https://github.com/Malik-Zain-555/MUDABBIR), my final-year project with a team: a platform for studying the Quran by subject. The [reader](https://mudabbir.onrender.com) is live.
-- [**SecureStego**](https://github.com/Malik-Zain-555/SecureStego) encrypts a message, then hides it inside a picture or a sound file.
-- [**Hisaab**](https://github.com/Malik-Zain-555/Hisaab) splits expenses between friends and roommates. AI-assisted and vibe-coded.
-- [**Last Walker**](https://github.com/Malik-Zain-555/Last-Walker), my first ever game, made in Unity.
-- [**Zylo**](https://github.com/Malik-Zain-555/Zylo), a social platform. Tutorial-guided, and where I learned full-stack basics.
+<p align="center"><a href="https://github.com/Malik-Zain-555/resume-category-classifier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/resume-night.svg"><img src="assets/resume-day.svg" width="49%" alt="Resume classifier for 24 job fields: embeddings reach 74.4% test accuracy, TF-IDF 71.8%, with overlapping cross-validation ranges. It answers UNSURE when confidence is low."></picture></a>
+<a href="https://github.com/Malik-Zain-555/churn-prediction-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/churn-night.svg"><img src="assets/churn-day.svg" width="49%" alt="Churn prediction: logistic regression catches 83 of 100 customers who leave, random forest only 45, although the forest has the higher accuracy."></picture></a></p>
 
-## Fresh from the workshop
+<a href="https://github.com/Malik-Zain-555/Riphah-DDB_ADBMS-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/database-night.svg"><img src="assets/database-day.svg" width="100%" alt="Distributed MongoDB for three campuses, built with a teammate. With each primary killed under load, a replica took over in 10 to 11 seconds, and none of 57,378 confirmed writes were lost."></picture></a>
 
-- [**swoop**](https://github.com/Malik-Zain-555/swoop), today: The player is called Kinoro now
-- [**kinoro**](https://github.com/Malik-Zain-555/kinoro), today: Pro page: lyrics for songs
-- [**MUDABBIR**](https://github.com/Malik-Zain-555/MUDABBIR), yesterday: Improve navbar dropdowns and the subjects, courses and khutbaat pages
-- [**halka**](https://github.com/Malik-Zain-555/halka), 3 days ago: Fix what real use found, and make the address bar faster (Milestones…
-- [**Riphah-DDB_ADBMS-Project**](https://github.com/Malik-Zain-555/Riphah-DDB_ADBMS-Project), 8 days ago: Distributed MongoDB for Riphah: design, build, break
+<p align="center"><a href="https://github.com/Malik-Zain-555/MUDABBIR"><img src="assets/mudabbir.svg" width="49%" alt="Mudabbir: study the Quran by subject. Final-year team project, the reader is live."></a>
+<a href="https://github.com/Malik-Zain-555/SecureStego"><img src="assets/stego.svg" width="49%" alt="SecureStego: encrypts a message, then hides it inside a picture or a sound file."></a>
+<a href="https://github.com/Malik-Zain-555/Hisaab"><img src="assets/hisaab.svg" width="49%" alt="Hisaab: shared expenses for friends and roommates. Vibe-coded with AI."></a>
+<a href="https://github.com/Malik-Zain-555/Zylo"><img src="assets/zylo.svg" width="49%" alt="Zylo: a social platform with posts, likes and follows. Tutorial-guided, where I learned full-stack basics."></a></p>
 
-## What I love
+<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/metro-night.svg"><img src="assets/metro-day.svg" width="100%" alt="A metro map of all 63 public projects since December 2023, on five lines: Web, University, Games, mobile, Python and AI, Rust desktop. Next stops: deep learning and RAG apps."></picture></a>
 
-- **JavaScript**, and websites that move. That's where I started.
-- **Small apps that open instantly.** It's why I build them in Rust.
-- **Opening up a model** to see what it really learned.
-- **Making games**, even the clumsy first ones.
+<details><summary><b>Every stop, with links</b></summary>
 
-## Where I'm heading
+**Web:** [Zain_Website](https://github.com/Malik-Zain-555/Zain_Website), [Waseem-Bhai-Project-No.1](https://github.com/Malik-Zain-555/Waseem-Bhai-Project-No.1), [Ochi-website-Clone](https://github.com/Malik-Zain-555/Ochi-website-Clone), [Grid-ScrollAnimation-using-Lenis](https://github.com/Malik-Zain-555/Grid-ScrollAnimation-using-Lenis), [twogood_website_clone](https://github.com/Malik-Zain-555/twogood_website_clone), [AppleMacBookLandingPage](https://github.com/Malik-Zain-555/AppleMacBookLandingPage), [ToDo-List-App](https://github.com/Malik-Zain-555/ToDo-List-App), [WeThinkElastic-Clone](https://github.com/Malik-Zain-555/WeThinkElastic-Clone), [MZ-Player](https://github.com/Malik-Zain-555/MZ-Player), [Notes-App](https://github.com/Malik-Zain-555/Notes-App), [MZ-Chat](https://github.com/Malik-Zain-555/MZ-Chat), [Everything-about-React](https://github.com/Malik-Zain-555/Everything-about-React), [Zylo](https://github.com/Malik-Zain-555/Zylo), [Chat-WebApp](https://github.com/Malik-Zain-555/Chat-WebApp), [EMS](https://github.com/Malik-Zain-555/EMS), [MultiPages-TourGuide](https://github.com/Malik-Zain-555/MultiPages-TourGuide), [InteractiveTourGuide-React](https://github.com/Malik-Zain-555/InteractiveTourGuide-React), [Blog](https://github.com/Malik-Zain-555/Blog), [WiseMail](https://github.com/Malik-Zain-555/WiseMail), [Web](https://github.com/Malik-Zain-555/Web), [Living-Readme](https://github.com/Malik-Zain-555/Living-Readme), [Backend](https://github.com/Malik-Zain-555/Backend), [nodejs-k8s-app](https://github.com/Malik-Zain-555/nodejs-k8s-app), [InventoryOS_POS-System](https://github.com/Malik-Zain-555/InventoryOS_POS-System), [Nova-Launcher](https://github.com/Malik-Zain-555/Nova-Launcher), [Hisaab](https://github.com/Malik-Zain-555/Hisaab)
 
-- **Now:** NLP, and building Sahi Daam.
-- **Next:** a grammar and punctuation error explainer.
-- **Later:** deep learning (ANN, CNN, RNN) and RAG apps, inshallah, on the way to AI Engineer.
+**University:** [RestaurantManagementSystem](https://github.com/Malik-Zain-555/RestaurantManagementSystem), [Cpp-DSA-LabTask-Sems-3](https://github.com/Malik-Zain-555/Cpp-DSA-LabTask-Sems-3), [LMS](https://github.com/Malik-Zain-555/LMS), [Huffman-Compression](https://github.com/Malik-Zain-555/Huffman-Compression), [ATM](https://github.com/Malik-Zain-555/ATM), [COAL-LabTask-Sems-3](https://github.com/Malik-Zain-555/COAL-LabTask-Sems-3), [Analysis-of-Algorithm](https://github.com/Malik-Zain-555/Analysis-of-Algorithm), [CA-Lab-Tasks](https://github.com/Malik-Zain-555/CA-Lab-Tasks), [Git-Class](https://github.com/Malik-Zain-555/Git-Class), [MUDABBIR](https://github.com/Malik-Zain-555/MUDABBIR), [SecureStego](https://github.com/Malik-Zain-555/SecureStego), [Riphah-DDB_ADBMS-Project](https://github.com/Malik-Zain-555/Riphah-DDB_ADBMS-Project)
 
-I label anything built with AI as AI-built, and tutorial work as tutorial-guided.
+**Games, mobile:** [Bubble-Game](https://github.com/Malik-Zain-555/Bubble-Game), [Flutter-Lab](https://github.com/Malik-Zain-555/Flutter-Lab), [Unity-Essentials](https://github.com/Malik-Zain-555/Unity-Essentials), [FlutterWithGambe](https://github.com/Malik-Zain-555/FlutterWithGambe), [Last-Walker](https://github.com/Malik-Zain-555/Last-Walker), [Todo-Flutter](https://github.com/Malik-Zain-555/Todo-Flutter), [Challenges-Flutter](https://github.com/Malik-Zain-555/Challenges-Flutter), [GP-Assignment-01](https://github.com/Malik-Zain-555/GP-Assignment-01), [GP-Project](https://github.com/Malik-Zain-555/GP-Project), [Everything](https://github.com/Malik-Zain-555/Everything), [Habit-Tracker](https://github.com/Malik-Zain-555/Habit-Tracker)
 
-*Never stop because life is not end yet.*
+**Python and AI:** [Zocker](https://github.com/Malik-Zain-555/Zocker), [Python_Internship_HexSoftwares](https://github.com/Malik-Zain-555/Python_Internship_HexSoftwares), [Python-Projects](https://github.com/Malik-Zain-555/Python-Projects), [Vgsales-Exploratory-Analysis](https://github.com/Malik-Zain-555/Vgsales-Exploratory-Analysis), [EDA-Titanic](https://github.com/Malik-Zain-555/EDA-Titanic), [EDA-Heart_Disease](https://github.com/Malik-Zain-555/EDA-Heart_Disease), [Assignments-FlyRank](https://github.com/Malik-Zain-555/Assignments-FlyRank), [churn-prediction-pipeline](https://github.com/Malik-Zain-555/churn-prediction-pipeline), [resume-category-classifier](https://github.com/Malik-Zain-555/resume-category-classifier), [fake_news_style_detector](https://github.com/Malik-Zain-555/fake_news_style_detector), [sahi-daam-fair-price-detector](https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector)
+
+**Rust desktop:** [kinoro](https://github.com/Malik-Zain-555/kinoro), [swoop](https://github.com/Malik-Zain-555/swoop), [halka](https://github.com/Malik-Zain-555/halka)
+
+</details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-night.svg"><img src="assets/rhythm-day.svg" width="100%" alt="My commits by hour of the day: busiest at 11 PM. Contributions per year: 2022: 1, 2023: 9, 2024: 49, 2025: 270, 2026: 295. Main languages: JavaScript 14, HTML 8, Jupyter 7, Python 6, C++ 6, Other 20."></picture>
+
+<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: MUDABBIR, today: Add project, progress and design docs and shorten CLAUDE.md (#40); swoop, today: The player is called Kinoro now; kinoro, today: Pro page: lyrics for songs; halka, 3 days ago: Fix what real use found, and make the address bar faster (Milestones 8 and 9); Riphah-DDB_ADBMS-Project, 8 days ago: Distributed MongoDB for Riphah: design, build, break"></picture></a>
+
+<a href="https://zikakito.itch.io/"><img src="assets/arcade.svg" width="100%" alt="ZIKAKITO: my name in games and online. A small cube hops across the letters and lights them up. My first game was Bubble Game in 2024, my first in Unity was Last Walker in 2025."></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/love-night.svg"><img src="assets/love-day.svg" width="100%" alt="I love websites that move, apps that open fast, opening up models, and making games."></picture>
+
+<p align="center"><i>Never stop because life is not end yet.</i><br><sub>I label anything built with AI as AI-built, and tutorial work as tutorial-guided. Every picture here is drawn by <a href=".github/scripts">my own scripts</a>, made with AI help. The live ones are redrawn every 6 hours.</sub></p>

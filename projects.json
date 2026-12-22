@@ -1,14 +1,10 @@
 {
   "_help": "THE ONE FILE YOU EDIT. It drives both the GitHub profile README and the interactive site. Edit on GitHub (pencil icon), commit, and both update. Keep the quotes and commas. 'status' for route is done, now or later. 'level' for skills is 1 learning, 2 working, 3 comfortable. 'art' is one of player, wheel, bird, bars, ring, roc, scatter, cap, nodes. 'get' is optional: a button's text and link.",
   "user": "Malik-Zain-555",
-  "name": "Malik Zain",
+  "name": "Zain Ali",
   "site": "https://malik-zain-555.github.io/Malik-Zain-555/",
-  "hero": "Malik Zain. BS CS student at Riphah and AI/ML intern at FlyRank, in Islamabad. I build small machine-learning projects, then measure where they break.",
-  "chips": [
-    "Now: NLP",
-    "Building: Sahi Daam",
-    "Later, inshallah: deep learning, RAG"
-  ],
+  "hero": "Zain Ali. BS CS student at Riphah and AI/ML intern at FlyRank, in Islamabad. I build small machine-learning projects, then measure where they break.",
+  "chips": ["Now: NLP", "Building: Sahi Daam", "Later, inshallah: deep learning, RAG"],
   "intro": "BS CS student at Riphah and AI/ML intern at FlyRank, in Islamabad. I build small machine-learning projects, then measure where they break. **I learn by building, not by theory.** No offense to theory, it just isn't how I learn.",
   "now": "NLP, and building Sahi Daam",
   "next": "a grammar and punctuation error explainer",
@@ -53,25 +49,11 @@
       "art": "player",
       "color": "--ye",
       "blurb": "A fast player for Windows, free in the Microsoft Store. It can write English subtitles for videos that have none, offline.",
-      "tags": [
-        "Built with AI help",
-        "Rust",
-        "Windows",
-        "Microsoft Store"
-      ],
-      "get": [
-        "Get it",
-        "https://apps.microsoft.com/detail/9P6MRZ0BQDFL"
-      ],
+      "tags": ["Built with AI help", "Rust", "Windows", "Microsoft Store"],
+      "get": ["Get it", "https://apps.microsoft.com/detail/9P6MRZ0BQDFL"],
       "notes": [
-        [
-          "Works on",
-          "Windows 10 and 11 only."
-        ],
-        [
-          "Caveat",
-          "Making subtitles needs a 730 MB download, once. The file from my website isn't signed, so Windows asks before the first start. The Store version doesn't."
-        ]
+        ["Works on", "Windows 10 and 11 only."],
+        ["Caveat", "Making subtitles needs a 730 MB download, once. The file from my website isn't signed, so Windows asks before the first start. The Store version doesn't."]
       ]
     },
     {
@@ -82,26 +64,11 @@
       "art": "wheel",
       "color": "--tg",
       "blurb": "Download videos by pointing at them. Hold a key over a video, move to a format, let go.",
-      "tags": [
-        "Built with AI help",
-        "Rust",
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "get": [
-        "Get it",
-        "https://malik-zain-555.github.io/swoop/"
-      ],
+      "tags": ["Built with AI help", "Rust", "Windows", "macOS", "Linux"],
+      "get": ["Get it", "https://malik-zain-555.github.io/swoop/"],
       "notes": [
-        [
-          "Works on",
-          "Windows, macOS and Linux. The wheel is Windows only; the others have the window."
-        ],
-        [
-          "Caveat",
-          "It isn't signed, so Windows and macOS ask before the first start. The downloading itself is done by yt-dlp and ffmpeg."
-        ]
+        ["Works on", "Windows, macOS and Linux. The wheel is Windows only; the others have the window."],
+        ["Caveat", "It isn't signed, so Windows and macOS ask before the first start. The downloading itself is done by yt-dlp and ffmpeg."]
       ]
     },
     {
@@ -112,21 +79,10 @@
       "art": "bird",
       "color": "--mt",
       "blurb": "A light web browser for Windows, with ad blocking, a sidebar, and few tabs kept in memory.",
-      "tags": [
-        "Built with AI help",
-        "Rust",
-        "WebView2",
-        "Windows"
-      ],
+      "tags": ["Built with AI help", "Rust", "WebView2", "Windows"],
       "notes": [
-        [
-          "Status",
-          "It works, but there is no public release yet. It still needs signed updates and tests on other PCs."
-        ],
-        [
-          "Caveat",
-          "It isn't a new engine. It is a small Rust program around WebView2, the Chromium engine Windows already has."
-        ]
+        ["Status", "It works, but there is no public release yet. It still needs signed updates and tests on other PCs."],
+        ["Caveat", "It isn't a new engine. It is a small Rust program around WebView2, the Chromium engine Windows already has."]
       ]
     },
     {
@@ -137,21 +93,10 @@
       "art": "scatter",
       "color": "--tg2",
       "blurb": "Estimates fair prices for Pakistani property listings and flags ones priced far above similar listings.",
-      "tags": [
-        "Python",
-        "scikit-learn",
-        "XGBoost",
-        "Streamlit"
-      ],
+      "tags": ["Python", "scikit-learn", "XGBoost", "Streamlit"],
       "notes": [
-        [
-          "Data",
-          "Scraped from zameen.com with requests + BeautifulSoup, starting with DHA Islamabad rentals."
-        ],
-        [
-          "Status",
-          "No headline metric yet. I will publish one when I can defend it."
-        ]
+        ["Data", "Scraped from zameen.com with requests + BeautifulSoup, starting with DHA Islamabad rentals."],
+        ["Status", "No headline metric yet. I will publish one when I can defend it."]
       ],
       "result": "in progress",
       "caveat": "Fair prices for Pakistani property listings, from zameen.com. No headline metric until I can defend one."
@@ -164,21 +109,10 @@
       "art": "bars",
       "color": "--cb2",
       "blurb": "Sorts resumes into 24 job categories and answers UNSURE when confidence is low.",
-      "tags": [
-        "scikit-learn",
-        "embeddings",
-        "FastAPI",
-        "Docker"
-      ],
+      "tags": ["scikit-learn", "embeddings", "FastAPI", "Docker"],
       "notes": [
-        [
-          "Result",
-          "74.4% with sentence embeddings, up from 71.8% with TF-IDF."
-        ],
-        [
-          "Caveat",
-          "Reading the model weights showed which words it leans on, so I trust it where it says UNSURE, not blindly."
-        ]
+        ["Result", "74.4% with sentence embeddings, up from 71.8% with TF-IDF."],
+        ["Caveat", "Reading the model weights showed which words it leans on, so I trust it where it says UNSURE, not blindly."]
       ],
       "result": "**74.4%** test accuracy (71.8% with TF-IDF)",
       "caveat": "Says UNSURE when it isn't confident. Shipped with FastAPI + Docker."
@@ -191,19 +125,10 @@
       "art": "ring",
       "color": "--pk",
       "blurb": "TF-IDF + Logistic Regression for fake vs real news, plus an investigation of what it learned.",
-      "tags": [
-        "scikit-learn",
-        "TF-IDF"
-      ],
+      "tags": ["scikit-learn", "TF-IDF"],
       "notes": [
-        [
-          "Result",
-          "About 98% accuracy."
-        ],
-        [
-          "Caveat",
-          "It learns the source's writing style, not truth. A \"Reuters\" shortcut sits in the top weights, so 98% overstates what it knows."
-        ]
+        ["Result", "About 98% accuracy."],
+        ["Caveat", "It learns the source's writing style, not truth. A \"Reuters\" shortcut sits in the top weights, so 98% overstates what it knows."]
       ],
       "result": "**~98%** accuracy",
       "caveat": "It learned the source's style, not truth: a \"Reuters\" shortcut sits in the top weights."
@@ -216,20 +141,10 @@
       "art": "roc",
       "color": "--mt",
       "blurb": "Predicts which customers will churn, from raw data to a live app.",
-      "tags": [
-        "Pipeline",
-        "LogReg",
-        "Streamlit"
-      ],
+      "tags": ["Pipeline", "LogReg", "Streamlit"],
       "notes": [
-        [
-          "Result",
-          "0.86 ROC-AUC with 83% recall on churners."
-        ],
-        [
-          "Built with",
-          "ColumnTransformer + Pipeline, deployed as an interactive Streamlit app."
-        ]
+        ["Result", "0.86 ROC-AUC with 83% recall on churners."],
+        ["Built with", "ColumnTransformer + Pipeline, deployed as an interactive Streamlit app."]
       ],
       "result": "**0.86** ROC-AUC, 83% recall",
       "caveat": "ColumnTransformer + Pipeline, deployed as a Streamlit app."
@@ -242,28 +157,14 @@
       "art": "cap",
       "color": "--ye",
       "blurb": "My final-year project, built with a team: a platform for studying the Quran by subject, in Arabic with Urdu and English.",
-      "tags": [
-        "React",
-        "FastAPI",
-        "Oracle",
-        "Team project"
-      ],
+      "tags": ["React", "FastAPI", "Oracle", "Team project"],
       "notes": [
-        [
-          "Live today",
-          "The Quran reader, by surah or parah."
-        ],
-        [
-          "Caveat",
-          "The rest is still being built: subjects with MCQs, short courses with certificates, assessments, and AI-generated summaries."
-        ]
+        ["Live today", "The Quran reader, by surah or parah."],
+        ["Caveat", "The rest is still being built: subjects with MCQs, short courses with certificates, assessments, and AI-generated summaries."]
       ],
       "result": "Quran reader live",
       "caveat": "Subjects, courses, assessments and AI summaries are still being built.",
-      "get": [
-        "Open it",
-        "https://mudabbir.onrender.com"
-      ]
+      "get": ["Open it", "https://mudabbir.onrender.com"]
     },
     {
       "repo": "Zylo",
@@ -273,17 +174,9 @@
       "art": "nodes",
       "color": "--lc",
       "blurb": "A social platform: auth, posts, likes, comments, follows, notifications, media uploads.",
-      "tags": [
-        "Node.js",
-        "Express",
-        "EJS",
-        "MySQL"
-      ],
+      "tags": ["Node.js", "Express", "EJS", "MySQL"],
       "notes": [
-        [
-          "How it was made",
-          "Tutorial-guided. This is where I learned full-stack basics."
-        ]
+        ["How it was made", "Tutorial-guided. This is where I learned full-stack basics."]
       ],
       "result": "full-stack social platform",
       "caveat": "Tutorial-guided: where I learned full-stack basics."
@@ -407,96 +300,110 @@
     }
   ],
   "links": [
-    [
-      "Site",
-      "https://malik-zain-555.github.io/Malik-Zain-555/"
-    ],
-    [
-      "GitHub",
-      "https://github.com/Malik-Zain-555"
-    ],
-    [
-      "LinkedIn",
-      "https://www.linkedin.com/in/malikzain555/"
-    ],
-    [
-      "itch.io",
-      "https://zikakito.itch.io/"
-    ]
+    ["Site", "https://malik-zain-555.github.io/Malik-Zain-555/"],
+    ["GitHub", "https://github.com/Malik-Zain-555"],
+    ["LinkedIn", "https://www.linkedin.com/in/malikzain555/"],
+    ["itch.io", "https://zikakito.itch.io/"]
   ],
   "readme": {
-    "_help": "Only the GitHub profile README uses this part. 'lit' is how many of a building's 100 windows are on; null draws a building site.",
+    "_help": "Only the GitHub profile README uses this part. The drawings are made by .github/scripts/scenes.py. A new repo joins the metro map by itself, on the line marked 'rest'; move its name to another line here.",
     "line": "I learn by building, not by theory.",
-    "about": "I'm a BS CS student at Riphah International University and an AI/ML intern at FlyRank, in Islamabad. I ship small desktop apps, train machine-learning models, and then go looking for where they break. No offense to theory, it just isn't how I learn.",
+    "about": "I'm **Zain Ali**, a BS CS student at Riphah and AI/ML intern at FlyRank in Islamabad. Online I'm **ZIKAKITO**. Every graph below is my real data.",
     "apps": [
       {
         "repo": "kinoro",
         "name": "Kinoro",
-        "made": "Written in Rust, with AI help.",
-        "image": "site/music.png",
-        "alt": "Kinoro playing a song, with its lyrics beside it",
         "url": "https://malik-zain-555.github.io/kinoro/",
         "text": "A fast video and music player for Windows. 4K on the graphics chip, lyrics, an equalizer, and English subtitles made offline for videos that have none.",
-        "links": [["Microsoft Store", "https://apps.microsoft.com/detail/9P6MRZ0BQDFL"], ["Website", "https://malik-zain-555.github.io/kinoro/"], ["Code", "https://github.com/Malik-Zain-555/kinoro"]]
+        "links": [
+          ["Microsoft Store", "https://apps.microsoft.com/detail/9P6MRZ0BQDFL"],
+          ["Website", "https://malik-zain-555.github.io/kinoro/"],
+          ["Code", "https://github.com/Malik-Zain-555/kinoro"]
+        ]
       },
       {
         "repo": "swoop",
         "name": "Swoop",
-        "made": "Written in Rust, with AI help.",
-        "image": "site/window.png",
-        "alt": "The Swoop window with a video ready to download",
         "url": "https://malik-zain-555.github.io/swoop/",
         "text": "Download videos by pointing at them. Hold a key over a video in your browser, swoop to a format, let go. Runs on Windows, macOS and Linux.",
-        "links": [["Download", "https://malik-zain-555.github.io/swoop/"], ["Code", "https://github.com/Malik-Zain-555/swoop"]]
+        "links": [
+          ["Download", "https://malik-zain-555.github.io/swoop/"],
+          ["Code", "https://github.com/Malik-Zain-555/swoop"]
+        ]
       }
     ],
-    "apps_note": "Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for \"light in weight\". Built with AI help. It works, and it still needs signed updates before a public release.",
-    "models": [
-      {
-        "repo": "resume-category-classifier",
-        "name": "Resume classifier",
-        "lit": 74,
-        "score": "74.4% test accuracy",
-        "text": "Sorts resumes into 24 job types. Embeddings beat TF-IDF (71.8%).",
-        "catch": "It isn't always sure, so it answers UNSURE when confidence is low."
+    "alias": "ZIKAKITO",
+    "links": [["site", "My site", "Play with it", "https://malik-zain-555.github.io/Malik-Zain-555/"], ["linkedin", "LinkedIn", "Work with me", "https://www.linkedin.com/in/malikzain555/"], ["itch", "itch.io", "Find ZIKAKITO", "https://zikakito.itch.io/"]],
+    "metro": {
+      "short": {
+        "Zain_Website": "First website",
+        "twogood_website_clone": "TwoGood clone",
+        "InventoryOS_POS-System": "Inventory OS",
+        "RestaurantManagementSystem": "Restaurant system",
+        "Huffman-Compression": "Huffman",
+        "MUDABBIR": "Mudabbir",
+        "Riphah-DDB_ADBMS-Project": "MongoDB cluster",
+        "Bubble-Game": "Bubble Game",
+        "Last-Walker": "Last Walker",
+        "Habit-Tracker": "Habit Tracker",
+        "Zocker": "Zocker",
+        "Vgsales-Exploratory-Analysis": "Game sales",
+        "sahi-daam-fair-price-detector": "Sahi Daam",
+        "swoop": "Swoop, Kinoro, Halka",
+        "Assignments-FlyRank": "FlyRank"
       },
-      {
-        "repo": "fake_news_style_detector",
-        "name": "Fake news detector",
-        "lit": 98,
-        "score": "~98% accuracy",
-        "text": "Looks brilliant, so I opened it up to see what it had learned.",
-        "catch": "It learned the publisher's writing style, not truth. The word \"Reuters\" sits in the top weights."
-      },
-      {
-        "repo": "churn-prediction-pipeline",
-        "name": "Churn prediction",
-        "lit": 83,
-        "score": "83% recall, 0.86 ROC-AUC",
-        "text": "Finds customers about to leave, from raw data to a Streamlit app.",
-        "catch": "17 of every 100 customers who leave still slip past it."
-      },
-      {
-        "repo": "sahi-daam-fair-price-detector",
-        "name": "Sahi Daam",
-        "lit": null,
-        "score": "Under construction",
-        "text": "What should a house in Islamabad really cost?",
-        "catch": "17,000 scraped listings cleaned down to 8,400, and no headline number until I can defend one."
-      }
-    ],
-    "more": [
-      "[**Mudabbir**](https://github.com/Malik-Zain-555/MUDABBIR), my final-year project with a team: a platform for studying the Quran by subject. The [reader](https://mudabbir.onrender.com) is live.",
-      "[**SecureStego**](https://github.com/Malik-Zain-555/SecureStego) encrypts a message, then hides it inside a picture or a sound file.",
-      "[**Hisaab**](https://github.com/Malik-Zain-555/Hisaab) splits expenses between friends and roommates. AI-assisted and vibe-coded.",
-      "[**Last Walker**](https://github.com/Malik-Zain-555/Last-Walker), my first ever game, made in Unity.",
-      "[**Zylo**](https://github.com/Malik-Zain-555/Zylo), a social platform. Tutorial-guided, and where I learned full-stack basics."
-    ],
-    "love": [
-      "**JavaScript**, and websites that move. That's where I started.",
-      "**Small apps that open instantly.** It's why I build them in Rust.",
-      "**Opening up a model** to see what it really learned.",
-      "**Making games**, even the clumsy first ones."
-    ]
+      "lines": [
+        {
+          "name": "Web",
+          "rest": true,
+          "stops": ["Zain_Website", "Waseem-Bhai-Project-No.1", "Ochi-website-Clone", "Grid-ScrollAnimation-using-Lenis", "twogood_website_clone", "AppleMacBookLandingPage", "ToDo-List-App", "WeThinkElastic-Clone", "MZ-Player", "Notes-App", "MZ-Chat", "Everything-about-React", "Zylo", "Chat-WebApp", "EMS", "InteractiveTourGuide-React", "MultiPages-TourGuide", "Blog", "WiseMail", "Web", "Living-Readme", "Backend", "nodejs-k8s-app", "InventoryOS_POS-System", "Hisaab"],
+          "big": {
+            "Zain_Website": "up",
+            "twogood_website_clone": "up",
+            "Zylo": "up",
+            "WiseMail": "up",
+            "InventoryOS_POS-System": "up"
+          }
+        },
+        {
+          "name": "University",
+          "from": 0,
+          "stops": ["RestaurantManagementSystem", "Cpp-DSA-LabTask-Sems-3", "LMS", "COAL-LabTask-Sems-3", "ATM", "Huffman-Compression", "Analysis-of-Algorithm", "CA-Lab-Tasks", "Git-Class", "MUDABBIR", "SecureStego", "Riphah-DDB_ADBMS-Project"],
+          "big": {
+            "RestaurantManagementSystem": "down-start",
+            "Huffman-Compression": "up",
+            "MUDABBIR": "up"
+          }
+        },
+        {
+          "name": "Games, mobile",
+          "from": 0,
+          "stops": ["Bubble-Game", "Flutter-Lab", "Unity-Essentials", "FlutterWithGambe", "Last-Walker", "Todo-Flutter", "Challenges-Flutter", "GP-Assignment-01", "GP-Project", "Everything", "Habit-Tracker"],
+          "big": {
+            "Bubble-Game": "down",
+            "Last-Walker": "down-start",
+            "Habit-Tracker": "up"
+          }
+        },
+        {
+          "name": "Python and AI",
+          "from": 2,
+          "stops": ["Zocker", "Python_Internship_HexSoftwares", "Python-Projects", "Vgsales-Exploratory-Analysis", "EDA-Titanic", "EDA-Heart_Disease", "Assignments-FlyRank", "churn-prediction-pipeline", "resume-category-classifier", "fake_news_style_detector", "sahi-daam-fair-price-detector"],
+          "big": {
+            "Zocker": "down",
+            "sahi-daam-fair-price-detector": "up-end"
+          },
+          "next": ["Deep|learning", "RAG|apps"]
+        },
+        {
+          "name": "Rust desktop",
+          "from": 3,
+          "stops": ["swoop", "kinoro", "halka"],
+          "big": {
+            "swoop": "down"
+          }
+        }
+      ]
+    }
   }
 }
