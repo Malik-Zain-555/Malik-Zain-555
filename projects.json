@@ -1,5 +1,5 @@
 {
-  "_help": "THE ONE FILE YOU EDIT. It drives both the GitHub profile README and the interactive site. Edit on GitHub (pencil icon), commit, and both update. Keep the quotes and commas. 'status' for route is done, now or later. 'level' for skills is 1 learning, 2 working, 3 comfortable. 'art' is one of bars, ring, roc, scatter, cap, nodes.",
+  "_help": "THE ONE FILE YOU EDIT. It drives both the GitHub profile README and the interactive site. Edit on GitHub (pencil icon), commit, and both update. Keep the quotes and commas. 'status' for route is done, now or later. 'level' for skills is 1 learning, 2 working, 3 comfortable. 'art' is one of player, wheel, bird, bars, ring, roc, scatter, cap, nodes. 'get' is optional: a button's text and link.",
   "user": "Malik-Zain-555",
   "name": "Malik Zain",
   "site": "https://malik-zain-555.github.io/Malik-Zain-555/",
@@ -37,14 +37,95 @@
       "text": "Churn ROC-AUC, with 83% recall on churners"
     },
     {
-      "value": 6,
+      "value": 9,
       "decimals": 0,
       "suffix": "",
       "prefix": "",
-      "text": "Repos pinned, each with its caveat written down"
+      "text": "Projects, each with its caveat written down"
     }
   ],
   "projects": [
+    {
+      "repo": "kinoro",
+      "name": "Kinoro",
+      "metric": "4K",
+      "unit": "video and music player",
+      "art": "player",
+      "color": "--ye",
+      "blurb": "A fast player for Windows, free in the Microsoft Store. It can write English subtitles for videos that have none, offline.",
+      "tags": [
+        "Rust",
+        "Windows",
+        "Microsoft Store"
+      ],
+      "get": [
+        "Get it",
+        "https://apps.microsoft.com/detail/9P6MRZ0BQDFL"
+      ],
+      "notes": [
+        [
+          "Works on",
+          "Windows 10 and 11 only."
+        ],
+        [
+          "Caveat",
+          "Making subtitles needs a 730 MB download, once. The file from my website isn't signed, so Windows asks before the first start. The Store version doesn't."
+        ]
+      ]
+    },
+    {
+      "repo": "swoop",
+      "name": "Swoop",
+      "metric": "Alt+Q",
+      "unit": "and swoop",
+      "art": "wheel",
+      "color": "--tg",
+      "blurb": "Download videos by pointing at them. Hold a key over a video, move to a format, let go.",
+      "tags": [
+        "Rust",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "get": [
+        "Get it",
+        "https://malik-zain-555.github.io/swoop/"
+      ],
+      "notes": [
+        [
+          "Works on",
+          "Windows, macOS and Linux. The wheel is Windows only; the others have the window."
+        ],
+        [
+          "Caveat",
+          "It isn't signed, so Windows and macOS ask before the first start. The downloading itself is done by yt-dlp and ffmpeg."
+        ]
+      ]
+    },
+    {
+      "repo": "halka",
+      "name": "Halka",
+      "metric": "Light",
+      "unit": "in Urdu",
+      "art": "bird",
+      "color": "--mt",
+      "blurb": "A light web browser for Windows, with ad blocking, a sidebar, and few tabs kept in memory.",
+      "tags": [
+        "Rust",
+        "WebView2",
+        "Windows"
+      ],
+      "notes": [
+        [
+          "Status",
+          "It works, but there is no public release yet. It still needs signed updates and tests on other PCs."
+        ],
+        [
+          "Caveat",
+          "It isn't a new engine. It is a small Rust program around WebView2, the Chromium engine Windows already has."
+        ]
+      ]
+    },
     {
       "repo": "sahi-daam-fair-price-detector",
       "name": "Sahi Daam Fair-Price Detector",
