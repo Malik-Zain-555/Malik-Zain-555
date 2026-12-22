@@ -233,24 +233,34 @@
     },
     {
       "repo": "MUDABBIR",
-      "name": "MUDABBIR-FYP",
-      "metric": "FYP",
-      "unit": "university",
+      "name": "Mudabbir",
+      "metric": "Live",
+      "unit": "Quran reader",
       "art": "cap",
       "color": "--ye",
-      "blurb": "The repository for my university final year project.",
+      "blurb": "My final-year project, built with a team: a platform for studying the Quran by subject, in Arabic with Urdu and English.",
       "tags": [
-        "BS CS",
-        "Riphah"
+        "React",
+        "FastAPI",
+        "Oracle",
+        "Team project"
       ],
       "notes": [
         [
-          "Status",
-          "Work in progress. I will add a description here when it is ready to show."
+          "Live today",
+          "The Quran reader, by surah or parah."
+        ],
+        [
+          "Caveat",
+          "The rest is still being built: subjects with MCQs, short courses with certificates, assessments, and AI-generated summaries."
         ]
       ],
-      "result": "university final year project",
-      "caveat": "Work in progress."
+      "result": "Quran reader live",
+      "caveat": "Subjects, courses, assessments and AI summaries are still being built.",
+      "get": [
+        "Open it",
+        "https://mudabbir.onrender.com"
+      ]
     },
     {
       "repo": "Zylo",
