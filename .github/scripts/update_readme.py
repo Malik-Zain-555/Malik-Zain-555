@@ -100,7 +100,7 @@ def build(cfg, live):
            "## Apps you can install today\n", "<table><tr>"]
     for a in me["apps"]:
         r = live["releases"].get(a["repo"])
-        ver = f'<br><sub>Version {r["tag_name"].lstrip("v")}, released {rel(r["published_at"])}. Written in Rust.</sub>' if r else ""
+        ver = f'<br><sub>{a["made"]}' + (f' Version {r["tag_name"].lstrip("v")}, released {rel(r["published_at"])}.' if r else "") + "</sub>"
         links = " &nbsp;•&nbsp; ".join(f'<a href="{h}">{n}</a>' for n, h in a["links"])
         out.append(f'''<td width="50%" valign="top">
 <h3>{a["name"]}</h3>

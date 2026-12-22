@@ -54,6 +54,7 @@
       "color": "--ye",
       "blurb": "A fast player for Windows, free in the Microsoft Store. It can write English subtitles for videos that have none, offline.",
       "tags": [
+        "Built with AI help",
         "Rust",
         "Windows",
         "Microsoft Store"
@@ -82,6 +83,7 @@
       "color": "--tg",
       "blurb": "Download videos by pointing at them. Hold a key over a video, move to a format, let go.",
       "tags": [
+        "Built with AI help",
         "Rust",
         "Windows",
         "macOS",
@@ -111,6 +113,7 @@
       "color": "--mt",
       "blurb": "A light web browser for Windows, with ad blocking, a sidebar, and few tabs kept in memory.",
       "tags": [
+        "Built with AI help",
         "Rust",
         "WebView2",
         "Windows"
@@ -429,6 +432,7 @@
       {
         "repo": "kinoro",
         "name": "Kinoro",
+        "made": "Written in Rust, with AI help.",
         "image": "site/music.png",
         "alt": "Kinoro playing a song, with its lyrics beside it",
         "url": "https://malik-zain-555.github.io/kinoro/",
@@ -438,6 +442,7 @@
       {
         "repo": "swoop",
         "name": "Swoop",
+        "made": "Written in Rust, with AI help.",
         "image": "site/window.png",
         "alt": "The Swoop window with a video ready to download",
         "url": "https://malik-zain-555.github.io/swoop/",
@@ -445,7 +450,7 @@
         "links": [["Download", "https://malik-zain-555.github.io/swoop/"], ["Code", "https://github.com/Malik-Zain-555/swoop"]]
       }
     ],
-    "apps_note": "Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for \"light in weight\". It works, and it still needs signed updates before a public release.",
+    "apps_note": "Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for \"light in weight\". Built with AI help. It works, and it still needs signed updates before a public release.",
     "models": [
       {
         "repo": "resume-category-classifier",

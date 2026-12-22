@@ -11,17 +11,17 @@ I'm a BS CS student at Riphah International University and an AI/ML intern at Fl
 <h3>Kinoro</h3>
 <a href="https://malik-zain-555.github.io/kinoro/"><img src="https://raw.githubusercontent.com/Malik-Zain-555/kinoro/HEAD/site/music.png" alt="Kinoro playing a song, with its lyrics beside it" width="100%"></a>
 <p>A fast video and music player for Windows. 4K on the graphics chip, lyrics, an equalizer, and English subtitles made offline for videos that have none.</p>
-<p><b><a href="https://apps.microsoft.com/detail/9P6MRZ0BQDFL">Microsoft Store</a> &nbsp;•&nbsp; <a href="https://malik-zain-555.github.io/kinoro/">Website</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/kinoro">Code</a></b><br><sub>Version 0.5.0, released yesterday. Written in Rust.</sub></p>
+<p><b><a href="https://apps.microsoft.com/detail/9P6MRZ0BQDFL">Microsoft Store</a> &nbsp;•&nbsp; <a href="https://malik-zain-555.github.io/kinoro/">Website</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/kinoro">Code</a></b><br><sub>Written in Rust, with AI help. Version 0.5.0, released yesterday.</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3>Swoop</h3>
 <a href="https://malik-zain-555.github.io/swoop/"><img src="https://raw.githubusercontent.com/Malik-Zain-555/swoop/HEAD/site/window.png" alt="The Swoop window with a video ready to download" width="100%"></a>
 <p>Download videos by pointing at them. Hold a key over a video in your browser, swoop to a format, let go. Runs on Windows, macOS and Linux.</p>
-<p><b><a href="https://malik-zain-555.github.io/swoop/">Download</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/swoop">Code</a></b><br><sub>Version 0.6.1, released 8 days ago. Written in Rust.</sub></p>
+<p><b><a href="https://malik-zain-555.github.io/swoop/">Download</a> &nbsp;•&nbsp; <a href="https://github.com/Malik-Zain-555/swoop">Code</a></b><br><sub>Written in Rust, with AI help. Version 0.6.1, released 8 days ago.</sub></p>
 </td>
 </tr></table>
 
-Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for "light in weight". It works, and it still needs signed updates before a public release.
+Next out of the workshop: [**Halka**](https://github.com/Malik-Zain-555/halka), a light web browser for Windows. The name is Urdu for "light in weight". Built with AI help. It works, and it still needs signed updates before a public release.
 
 ## Models, with the catch written down
 
