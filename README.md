@@ -48,7 +48,7 @@ I'm **Zain Ali**, a BS CS student at Riphah and AI/ML intern at FlyRank in Islam
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-night.svg"><img src="assets/rhythm-day.svg" width="100%" alt="My commits by hour of the day: busiest at 2 PM. Contributions per year: 2022: 1, 2023: 9, 2024: 49, 2025: 270, 2026: 346. Main languages: JavaScript 15, HTML 8, Jupyter 7, Python 6, C++ 6, Other 23."></picture>
 
-<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: peregrine-releases, today: Download page; kinoro, today: Pro page: lyrics for songs; swoop, today: The player is called Kinoro now; Chakkar-Game, today: Film scenes: people who kneel stay down, camera goes to their level; tombolo, today: Tombolo 0.15.2: a dynamic island for Windows, with an installer"></picture></a>
+<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: kinoro, today: Pro page: lyrics for songs; swoop, today: The player is called Kinoro now; peregrine-releases, today: Download page; Chakkar-Game, today: Film scenes: people who kneel stay down, camera goes to their level; tombolo, today: Tombolo 0.15.2: a dynamic island for Windows, with an installer"></picture></a>
 
 <a href="https://zikakito.itch.io/"><img src="assets/arcade.svg" width="100%" alt="ZIKAKITO: my name in games and online. A small cube hops across the letters and lights them up. My first game was Bubble Game in 2024, my first in Unity was Last Walker in 2025."></a>
 
