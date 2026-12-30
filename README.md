@@ -1,4 +1,4 @@
-<a href="https://malik-zain-555.github.io/Malik-Zain-555/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-night.svg"><img src="assets/city-day.svg" width="100%" alt="Zain Ali, also known as ZIKAKITO. I learn by building, not by theory. A drawing of Islamabad where every tower is a day on GitHub and every lit window is one of 357 contributions in the last year."></picture></a>
+<a href="https://malik-zain-555.github.io/Malik-Zain-555/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-night.svg"><img src="assets/city-day.svg" width="100%" alt="Zain Ali, also known as ZIKAKITO. I learn by building, not by theory. A drawing of Islamabad where every tower is a day on GitHub and every lit window is one of 359 contributions in the last year."></picture></a>
 
 <p align="center"><a href="https://malik-zain-555.github.io/Malik-Zain-555/"><img src="assets/link-site.svg" width="32%" alt="My site: Play with it"></a>
 <a href="https://www.linkedin.com/in/malikzain555/"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn: Work with me"></a>
@@ -48,7 +48,7 @@ I'm **Zain Ali**, a BS CS student at Riphah and AI/ML intern at FlyRank in Islam
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-night.svg"><img src="assets/rhythm-day.svg" width="100%" alt="My commits by hour of the day: busiest at 11 PM. Contributions per year: 2022: 1, 2023: 9, 2024: 49, 2025: 270, 2026: 359. Main languages: JavaScript 15, HTML 8, Jupyter 7, Python 6, C++ 6, Other 23."></picture>
 
-<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: MUDABBIR, today: Remove the research sheet wording from the Angels summary (#44); zain-ali, today: Add the Chakkar download; Chakkar-Game, today: Film scenes: people who kneel stay down, camera goes to their level; sahi-daam-fair-price-detector, today: Stop when the site refuses a request; correct docs and .gitignore; kinoro, today: Pro page: lyrics for songs"></picture></a>
+<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: kinoro, today: Pro page: lyrics for songs; swoop, today: The player is called Kinoro now; MUDABBIR, today: Remove the research sheet wording from the Angels summary (#44); zain-ali, today: Add the Chakkar download; Chakkar-Game, today: Film scenes: people who kneel stay down, camera goes to their level"></picture></a>
 
 <a href="https://zikakito.itch.io/"><img src="assets/arcade.svg" width="100%" alt="ZIKAKITO: my name in games and online. A small cube hops across the letters and lights them up. My first game was Bubble Game in 2024, my first in Unity was Last Walker in 2025."></a>
 
