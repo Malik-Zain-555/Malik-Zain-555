@@ -48,7 +48,7 @@ I'm **Zain Ali**, a BS CS student at Riphah and AI/ML intern at FlyRank in Islam
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-night.svg"><img src="assets/rhythm-day.svg" width="100%" alt="My commits by hour of the day: busiest at 11 PM. Contributions per year: 2022: 1, 2023: 9, 2024: 49, 2025: 270, 2026: 359, 2027: 2. Main languages: JavaScript 15, HTML 8, Jupyter 7, Python 6, C++ 6, Other 23."></picture>
 
-<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: MUDABBIR, today: Learner or scholar sign-up, scholar verification and admin dashboard (#46); kinoro, today: Pro page: lyrics for songs; swoop, today: The player is called Kinoro now; zain-ali, 3 days ago: Add the Chakkar download; Chakkar-Game, 3 days ago: Film scenes: people who kneel stay down, camera goes to their level"></picture></a>
+<a href="https://github.com/Malik-Zain-555?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-night.svg"><img src="assets/board-day.svg" width="100%" alt="Latest work: resurface, today: Resurface site and demo; kinoro, today: Pro page: lyrics for songs; swoop, today: CI: use Quick CI to keep builds and skip jobs that already passed; quickci, today: Readme: fast-builds timing; MUDABBIR, today: Add the FYP-I project report (#47)"></picture></a>
 
 <a href="https://zikakito.itch.io/"><img src="assets/arcade.svg" width="100%" alt="ZIKAKITO: my name in games and online. A small cube hops across the letters and lights them up. My first game was Bubble Game in 2024, my first in Unity was Last Walker in 2025."></a>
 
